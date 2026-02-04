@@ -1,0 +1,8 @@
+
+{
+  "name": "BambooHR Clone",
+  "description": "A production-ready HRMS dashboard with full interactive capabilities, localStorage persistence, and role-based access control.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
